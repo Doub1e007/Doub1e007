@@ -1,10 +1,10 @@
 <a href="https://github.com/Doub1e007/computer-vision-in-action">
-    <img align="right" src="https://komarev.com/ghpvc/?username=Doub1e007&label=Visitors&color=red&style=flat&logo=github" alt="gtihub-visitors" />
+    <img align="right" src="https://komarev.com/ghpvc/?username=Doub1e007&label=Visitors&color=red&style=flat&logo=github" alt="GitHub profile visitors" />
 </a>
 
 ### Hi There is <a href="https://Doub1e007.github.io/">Doub1e</a> 👋
 
-<details><summary>(More) <em><b>I like to interact with different people so if you want to say</b> <a href="https://Doub1e007.github.io/" >"hello" </b></a>, <b>I'll be happy to meet you more!</b> : )</em></summary>
+<details><summary>(More) <em><b>I like to interact with different people so if you want to say</b> <a href="https://Doub1e007.github.io/">"hello"</a>, <b>I'll be happy to meet you more!</b> : )</em></summary>
  
 <!--my introduction start-->   
 1) be thirst
@@ -22,7 +22,7 @@
 
 [![-](https://img.shields.io/static/v1?style=flat-square&label=&logoColor=ffffff&color=FCC624&message=Linux&logo=Linux)](https://www.linux.org/)
 [![-](https://img.shields.io/static/v1?style=flat-square&label=&logoColor=ffffff&color=10B981&message=Rocky+Linux&logo=Rocky+Linux)](https://rockylinux.org/)
-[![-](https://img.shields.io/static/v1?style=flat-square&label=&logoColor=ffffff&color=262577&message=CentOS&logo=CentOS)](https://rockylinux.org/)
+[![CentOS](https://img.shields.io/static/v1?style=flat-square&label=&logoColor=ffffff&color=262577&message=CentOS&logo=CentOS)](https://www.centos.org/)
 [![-](https://img.shields.io/static/v1?style=flat-square&label=&logoColor=ffffff&color=0D597F&message=Alpine+Linux&logo=Alpine+Linux)](https://www.alpinelinux.org/)
 [![-](https://img.shields.io/static/v1?style=flat-square&label=&logoColor=ffffff&color=A81D33&message=Debian&logo=Debian)](https://www.debian.org/)
 
